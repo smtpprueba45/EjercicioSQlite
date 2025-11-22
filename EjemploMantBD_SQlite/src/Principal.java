@@ -71,6 +71,8 @@ public class Principal extends JFrame implements ActionListener{
 
 	public static void main(String[] args) {
 		 new Principal();
+		 System.out.println("Linea por consola 1");
+		 System.out.println("Linea por consola 2");
 		}//fin main
    
 }//fin class 
